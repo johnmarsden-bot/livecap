@@ -1,0 +1,71 @@
+# Builds the documentation site (docs/, Starlight) and publishes it to
+# GitHub Pages.
+#
+# Only on demand, to save Actions minutes, like the other workflows:
+# - On a version tag (v*): the site goes out with the release it describes.
+# - By hand (Actions > Docs > Run workflow): for a fix between releases.
+#
+# Needs Settings > Pages > Source set to "GitHub Actions". Day to day, preview
+# locally with `pnpm dev` in docs/.
+name: Docs
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+# Only the deploy job may write, below.
+permissions:
+  contents: read
+
+# One publish at a time; a newer run waits rather than cancelling one that is
+# halfway through deploying.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # This is a SHA-256 repository, which actions/checkout cannot fetch yet,
+      # so plain git does it. The ref goes through the environment, not into
+      # the script's text.
+      - name: Check out
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          git init --quiet --object-format=sha256 .
+          git remote add origin "https://github.com/$REPO"
+          git fetch --quiet --depth 1 origin "$GITHUB_REF"
+          git checkout --quiet FETCH_HEAD
+
+      # Actions are pinned to commits, with the tag they were read from.
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      # pnpm at the version docs/package.json names, through Node's corepack.
+      - name: Build
+        working-directory: docs
+        run: |
+          corepack enable
+          pnpm install --frozen-lockfile
+          pnpm build
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: docs/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

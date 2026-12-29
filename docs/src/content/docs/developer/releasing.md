@@ -41,3 +41,13 @@ code-signing certificate.
 - The sherpa-onnx and ONNX Runtime libraries beside the program (named in `Cargo.toml`'s `[package.metadata.packager]` resources on
   Windows, and as dylibs on macOS).
 - `CREDITS.md` lists third-party code and models with their licences.
+
+## The documentation site
+
+The **Docs** workflow (`.github/workflows/docs.yml`) builds `docs/` and publishes it to GitHub Pages, on the same `v*` tag as a release or
+by hand (Actions > Docs > Run workflow) for a fix in between. It needs **Settings > Pages > Source** set to **GitHub Actions** once.
+
+:::caution[Not tried yet]
+The workflow has never run. GitHub's `github-pages` environment may allow deployments only from the default branch; if a tag run is
+refused, add a rule for `v*` tags under Settings > Environments > github-pages.
+:::

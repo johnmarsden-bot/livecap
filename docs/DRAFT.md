@@ -69,10 +69,11 @@ Developer guide (`developer/`):
 - **D-D5** (Q-D5): yes, the window links to the virtual-microphone page, beside Speak for me's output choice. That's a code change, parked
   in kb `livecap/next-steps.md` step 11b.
 
+- **D-D9** (Q-D9): yes to a Pages workflow, `.github/workflows/docs.yml`: on `v*` tags or by hand only. It has never run, and nothing
+  publishes until it's in livecap, Pages' source is set to GitHub Actions, and a run happens.
+
 ## Open questions for John
 
 - **Q-D6:** where testers send bug reports: GitHub issues on livecap, or to John directly. The troubleshooting page has a `TODO(John)`.
 - **Q-D7:** the developer guide repeats much of `CLAUDE.md`. Keep both, or have `CLAUDE.md` point to the guide for the shared parts?
-- **Q-D9:** how the site gets published: a GitHub Pages workflow, run by hand or on `v*` tags only (livecap's rule on workflows), and
-  turning on Pages in the repository's settings. Nothing is published yet.
 - **Q-D8:** the site's address once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.
