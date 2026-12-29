@@ -2,7 +2,7 @@
 
 livecap needs a Mac with Apple silicon (M1 or later) and macOS 15 or later. Apple Translation, the Mac's default translator, needs macOS 26.
 
-1. Download `livecap_<version>_aarch64.dmg` from TODO(John): the download page.
+1. Open livecap's [Releases page](https://github.com/johnmarsden-dev/livecap/releases/latest) and download the file that ends in `_aarch64.dmg`.
 2. Open the `.dmg` and drag **livecap** into **Applications**.
 3. Open livecap from Applications. macOS will say it can't check the app for malicious software, because livecap isn't notarized by Apple.
    Click **Done**, then open **System Settings > Privacy & Security**, scroll down to the message about livecap, and click **Open Anyway**.
@@ -19,7 +19,7 @@ livecap lives in the menu bar, not the Dock. Its menu bar icon has **Settings…
 
 Next: [your first captions](first-run.md).
 
-> **Not tried yet:** the `.dmg` file name, the exact Gatekeeper wording on macOS 15 and 26, and whether the system-audio prompt appears
+> **Not tried yet:** the `.dmg` file name ending (no release exists yet), the exact Gatekeeper wording on macOS 15 and 26, and whether the system-audio prompt appears
 > on first use or only after a refusal.
 
 ## Uninstall

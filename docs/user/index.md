@@ -7,7 +7,7 @@ It can also do the reverse: **Speak for me** translates what you say and speaks 
 
 ## What you need
 
-| | Windows | macOS |
+| Need | Windows | macOS |
 |---|---|---|
 | System | Windows 10 or 11, 64-bit | macOS 15 or later, on Apple silicon (M1 or later) |
 | Disk space | About 1 GB for speech recognition and a few translation models; 9 GB more for TranslateGemma | The same |
@@ -16,11 +16,11 @@ It can also do the reverse: **Speak for me** translates what you say and speaks 
 
 > **Not tried yet:** the Windows 10 line and the disk figures are estimates from the model sizes, not measured on a fresh install.
 
-Linux is not supported.
+There is no Linux download yet.
 
 ## Start here
 
-1. Install it: [Windows](install-windows.md) or [macOS](install-macos.md).
+1. Download it from the [Releases page](https://github.com/johnmarsden-dev/livecap/releases/latest) and install it: [Windows](install-windows.md) or [macOS](install-macos.md).
 2. [Your first captions](first-run.md): about ten minutes, most of it downloading.
 3. Then, as you need them: [the caption window](captions.md), [choosing languages and models](languages-and-models.md),
    [Speak for me](speak-for-me.md) and [virtual microphones](virtual-microphones.md).
