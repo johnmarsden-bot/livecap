@@ -1,4 +1,6 @@
-# Releasing
+---
+title: "Releasing"
+---
 
 ## Installers locally
 
@@ -20,7 +22,9 @@ to the latest release, so the file names must keep their endings (`_aarch64.dmg`
 
 Run by hand (Actions > Installers > Run workflow), the same workflow builds both installers as artifacts without a release.
 
-> **Not tried yet:** no `v*` tag exists, so the release job has never run.
+:::caution[Not tried yet]
+No `v*` tag exists, so the release job has never run.
+:::
 
 ## Signing
 

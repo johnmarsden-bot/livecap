@@ -1,4 +1,6 @@
-# Building
+---
+title: "Building"
+---
 
 You need [Rust](https://rustup.rs) (stable) on every platform, and a recent `git`: the repository uses SHA-256 object IDs, which older
 versions of git can't read.
@@ -9,7 +11,9 @@ cd livecap
 git config core.hooksPath tools/hooks   # the pre-push checks; see Contributing
 ```
 
-> **Not tried yet:** which oldest git version can clone it.
+:::caution[Not tried yet]
+Which oldest git version can clone it.
+:::
 
 ## macOS (Apple silicon)
 

@@ -1,4 +1,6 @@
-# Models and voices
+---
+title: "Models and voices"
+---
 
 livecap downloads its models; none ship with it. `src/models/catalog.rs` lists what can be downloaded.
 

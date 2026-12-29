@@ -1,13 +1,15 @@
-# The caption window
+---
+title: "The caption window"
+---
 
 The window shows captions, and their translations, as people speak. It appears while captions run or the settings are open, and hides
 otherwise. Bring it back from the livecap icon: by the clock on Windows, in the menu bar on a Mac.
 
-The toolbar has **▶ Start** and **■ Stop**, the settings, and **Save audio** (see [troubleshooting](troubleshooting.md#sending-a-bug-report)).
+The toolbar has **▶ Start** and **■ Stop**, the settings, and **Save audio** (see [troubleshooting](../troubleshooting/#sending-a-bug-report)).
 
 ## Settings
 
-At the top, choose **Captions** or **Speak for me** ([Speak for me](speak-for-me.md) has its own settings, kept apart from these).
+At the top, choose **Captions** or **Speak for me** ([Speak for me](../speak-for-me/) has its own settings, kept apart from these).
 
 ### Listen to
 
@@ -20,7 +22,7 @@ At the top, choose **Captions** or **Speak for me** ([Speak for me](speak-for-me
 
 | Setting | What it does |
 |---|---|
-| **Recognition** | What turns speech into text. See [choosing models](languages-and-models.md#speech-recognition). |
+| **Recognition** | What turns speech into text. See [choosing models](../languages-and-models/#speech-recognition). |
 | **Spoken language** | The language people speak. Only languages the chosen recognition hears are offered. |
 | **Into** | The languages to translate into. Choose several to see them all at once, or none for captions only. |
 | **Engine** | What translates finished sentences: Opus-MT, TranslateGemma, or (on a Mac) Apple Translation. |
@@ -34,7 +36,9 @@ At the top, choose **Captions** or **Speak for me** ([Speak for me](speak-for-me
 - **Keep on top of other windows.**
 - **Show on every Space** (Mac only): otherwise the window stays on one desktop, and the menu bar icon brings it to you.
 
-> **Not tried yet:** the labels are read from `src/gui.rs`; their exact order and the names in the While speaking list are not checked by eye.
+:::caution[Not tried yet]
+The labels are read from `src/gui.rs`; their exact order and the names in the While speaking list are not checked by eye.
+:::
 
 ## How fast is it?
 

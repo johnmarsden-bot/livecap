@@ -1,4 +1,6 @@
-# Install on macOS
+---
+title: "Install on macOS"
+---
 
 livecap needs a Mac with Apple silicon (M1 or later) and macOS 15 or later. Apple Translation, the Mac's default translator, needs macOS 26.
 
@@ -17,14 +19,17 @@ livecap lives in the menu bar, not the Dock. Its menu bar icon has **Settings…
 - **To caption your microphone or use Speak for me**, livecap asks for the microphone. If you said no, turn it on under
   **System Settings > Privacy & Security > Microphone**.
 
-Next: [your first captions](first-run.md).
+Next: [your first captions](../first-run/).
 
-> **Not tried yet:** the `.dmg` file name ending (no release exists yet), the exact Gatekeeper wording on macOS 15 and 26, and whether the system-audio prompt appears
-> on first use or only after a refusal.
+:::caution[Not tried yet]
+The `.dmg` file name ending (no release exists yet), the exact Gatekeeper wording on macOS 15 and 26, and whether the system-audio prompt appears on first use or only after a refusal.
+:::
 
 ## Uninstall
 
 Drag livecap from Applications to the Trash. Models and saved audio are in `~/Library/Application Support/livecap`; delete that folder too
 to remove everything.
 
-> **Not tried yet:** the data folder path is read from the code (the `directories` crate's default for macOS).
+:::caution[Not tried yet]
+The data folder path is read from the code (the `directories` crate's default for macOS).
+:::

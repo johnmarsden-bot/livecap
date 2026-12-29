@@ -1,4 +1,6 @@
-# Virtual microphones
+---
+title: "Virtual microphones"
+---
 
 A virtual microphone is a pretend sound device: what one app plays into it, another app hears as a microphone. livecap uses one to speak
 your translated words into a meeting app. They are free:
@@ -25,7 +27,9 @@ The others hear your translated speech.
 To hear the voice yourself as well: open **Sound settings > More sound settings > Recording**, open **CABLE Output > Properties >
 Listen**, tick **Listen to this device**, and pick your headphones.
 
-> **Not tried yet:** VB-CABLE has not been tested end to end with livecap. The developer's calls used Voicemeeter Standard (below).
+:::caution[Not tried yet]
+VB-CABLE has not been tested end to end with livecap. The developer's calls used Voicemeeter Standard (below).
+:::
 
 ### Windows, with Voicemeeter Standard
 
@@ -37,7 +41,9 @@ This is the setup that has worked in real calls.
 3. On your real microphone's strip, turn **B** off, so the meeting doesn't hear your untranslated voice.
 4. In the meeting app, set the microphone to **Voicemeeter Out B1**.
 
-> **Not tried yet:** the exact device name livecap shows for Voicemeeter's input.
+:::caution[Not tried yet]
+The exact device name livecap shows for Voicemeeter's input.
+:::
 
 ### Mac, with BlackHole
 
@@ -48,7 +54,9 @@ This is the setup that has worked in real calls.
 To hear the voice yourself as well: open **Audio MIDI Setup**, click **+**, choose **Create Multi-Output Device**, tick your headphones and
 **BlackHole 2ch**, and choose that Multi-Output Device in **Speak into** instead.
 
-> **Not tried yet:** the Mac steps beyond step 2. livecap has spoken into BlackHole, but not through a meeting app or a Multi-Output Device.
+:::caution[Not tried yet]
+The Mac steps beyond step 2. livecap has spoken into BlackHole, but not through a meeting app or a Multi-Output Device.
+:::
 
 ## 2. Caption the meeting
 
@@ -62,7 +70,9 @@ You read the others' words, translated. No virtual microphone is needed.
 livecap captions everything that device plays, so mute other apps' sounds, or give the meeting a device of its own: with Voicemeeter
 Banana or Potato, set the meeting's speaker to **Voicemeeter AUX Input** and caption that device.
 
-> **Not tried yet:** the Voicemeeter AUX route. Captioning system audio itself works on both Windows and Mac.
+:::caution[Not tried yet]
+The Voicemeeter AUX route. Captioning system audio itself works on both Windows and Mac.
+:::
 
 ## 3. Speak for me and caption the meeting
 
@@ -85,7 +95,9 @@ second livecap from a terminal.
      meeting avoids that.
    - **Mac with a Multi-Output Device:** your headphones carry the voice too. Leave the Multi-Output Device out for this setup.
 
-> **Not tried yet:** this whole setup, apart from the Voicemeeter Standard lessons. The `run` flags are from `livecap run --help`.
+:::caution[Not tried yet]
+This whole setup, apart from the Voicemeeter Standard lessons. The `run` flags are from `livecap run --help`.
+:::
 
 ## Later
 

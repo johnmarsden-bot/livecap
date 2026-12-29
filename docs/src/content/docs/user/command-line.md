@@ -1,9 +1,13 @@
-# The command line
+---
+title: "The command line"
+---
 
 Everything the window does can also run from a terminal, which helps when testing. On Windows, open PowerShell; livecap is in the install
 folder, so use its full path or add the folder to `PATH`. On a Mac the program is `/Applications/livecap.app/Contents/MacOS/livecap`.
 
-> **Not tried yet:** both paths. On Windows the per-user install folder is likely under `%LOCALAPPDATA%`; check where the installer put it.
+:::caution[Not tried yet]
+Both paths. On Windows the per-user install folder is likely under `%LOCALAPPDATA%`; check where the installer put it.
+:::
 
 `livecap --help`, and `--help` after any command, list every option.
 

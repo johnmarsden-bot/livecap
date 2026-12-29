@@ -1,4 +1,6 @@
-# Your first captions
+---
+title: "Your first captions"
+---
 
 The first time livecap opens, it has no models yet, so its window shows **Get started**.
 
@@ -29,8 +31,9 @@ stop.
 
 To stop, click **■ Stop**. The close button stops captions and hides the window.
 
-> **Not tried yet:** this page follows the window's code (`src/gui/models_page.rs`, `src/gui.rs`), not a run on a fresh install. The exact
-> layout of the settings, and the colour of unfinished text, are not checked by eye.
+:::caution[Not tried yet]
+This page follows the window's code (`src/gui/models_page.rs`, `src/gui.rs`), not a run on a fresh install. The exact layout of the settings, and the colour of unfinished text, are not checked by eye.
+:::
 
 ## If no translation appears
 
@@ -38,6 +41,8 @@ To stop, click **■ Stop**. The close button stops captions and hides the windo
   TranslateGemma under **Models > Translation**. This happens most after **Skip**: on Windows the engine starts as TranslateGemma.
 - **On a Mac with macOS 15:** Apple Translation needs macOS 26. Choose **Opus-MT** under Engine.
 
-> **Not tried yet:** what the window shows on macOS 15 with Apple Translation chosen.
+:::caution[Not tried yet]
+What the window shows on macOS 15 with Apple Translation chosen.
+:::
 
-Next: [the caption window](captions.md), or [Speak for me](speak-for-me.md).
+Next: [the caption window](../captions/), or [Speak for me](../speak-for-me/).

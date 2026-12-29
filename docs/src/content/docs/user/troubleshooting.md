@@ -1,4 +1,6 @@
-# Troubleshooting
+---
+title: "Troubleshooting"
+---
 
 ## Installing and opening
 
@@ -32,7 +34,7 @@
 | The others hear you twice | The meeting also hears your real microphone. In Voicemeeter, turn **B** off on your microphone's strip. |
 | The voice sounds rough (Voicemeeter) | Set **A1** to your device's MME driver. |
 | Other apps went silent (Voicemeeter) | **A1** is on KS or WDM, which takes the device for itself. Use MME. |
-| You don't hear what livecap says | That's normal: it speaks only into the virtual microphone. See [virtual microphones](virtual-microphones.md) to hear it too. |
+| You don't hear what livecap says | That's normal: it speaks only into the virtual microphone. See [virtual microphones](../virtual-microphones/) to hear it too. |
 
 ## Downloads
 
@@ -50,4 +52,6 @@ is never used.
 
 The recording holds the voices of everyone in that minute. Only send it if they're fine with that.
 
-> **Not tried yet:** every row is from the code, the developer's notes and two live calls, not from testers' machines.
+:::caution[Not tried yet]
+Every row is from the code, the developer's notes and two live calls, not from testers' machines.
+:::

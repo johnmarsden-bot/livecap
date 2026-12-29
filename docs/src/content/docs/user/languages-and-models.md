@@ -1,11 +1,13 @@
-# Choosing languages and models
+---
+title: "Choosing languages and models"
+---
 
 livecap works with downloaded models, each doing one job. Manage them on the **Models** page: **Settings > Open Models…**, or **Models…**
 in the tray or menu bar menu. It has three tabs, and each row shows the model's size and licence. **← Back** (or Esc) returns to the
 captions.
 
 From a terminal, `livecap models list`, `livecap models add <name>` and `livecap models remove <name>` do the same
-([command line](command-line.md)).
+([command line](../command-line/)).
 
 ## Speech recognition
 
@@ -48,5 +50,6 @@ non-commercial voices** (Speak for me's settings): the two are one setting. Tick
 
 Without a chosen voice, livecap uses the most natural installed voice for the language that is allowed, including ones you install later.
 
-> **Not tried yet:** the "about 130 languages" count is worked out from the published catalogue (156 models, 25 of them into English); the speed figures are from
-> the developer's two machines. The Parakeet size adds up its files in the code.
+:::caution[Not tried yet]
+The "about 130 languages" count is worked out from the published catalogue (156 models, 25 of them into English); the speed figures are from the developer's two machines. The Parakeet size adds up its files in the code.
+:::

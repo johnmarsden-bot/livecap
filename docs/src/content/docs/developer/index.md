@@ -1,13 +1,15 @@
-# Developer guide
+---
+title: "Developer guide"
+---
 
 livecap is written in Rust and runs on macOS (Apple silicon) and Windows. It captures system audio or a microphone, turns speech into text
 with on-device models, translates it, and shows captions in a small window; Speak for me also speaks the translation into a virtual
 microphone. Latency matters most, then translation quality. Everything runs offline once the models are downloaded.
 
-1. [Building](building.md): from a fresh machine to a running build, on macOS, Windows and (for development only) Linux.
-2. [Contributing](contributing.md): branches, checks and the rules the code follows.
-3. [Models and voices](models-and-voices.md): where models come from, and how the published catalogues are rebuilt.
-4. [Releasing](releasing.md): installers and GitHub releases.
+1. [Building](building/): from a fresh machine to a running build, on macOS, Windows and (for development only) Linux.
+2. [Contributing](contributing/): branches, checks and the rules the code follows.
+3. [Models and voices](models-and-voices/): where models come from, and how the published catalogues are rebuilt.
+4. [Releasing](releasing/): installers and GitHub releases.
 
 ## How the code is laid out
 
