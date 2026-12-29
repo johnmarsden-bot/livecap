@@ -14,31 +14,32 @@ one to edit from now on.
   most likely to be wrong carry a `> **Not tried yet:**` line. Screens are described by their labels, not checked by eye.
 - The developer guide is from `CLAUDE.md`, `tools/hooks/pre-push`, `.github/workflows/installers.yml` and the module comments in `src/`,
   plus a Linux development build tried on 2026-12-25 (kb `livecap/livecap.md`, P4).
-- Plain Markdown with relative links and no front matter, so any of the generators below can take them with small changes (listed per
-  generator in [generator-options.md](generator-options.md)).
+- **Now a Starlight site** (D-D2): `cd docs && pnpm install && pnpm build` builds it into `docs/dist`; `pnpm dev` previews it. Built on
+  2026-12-29: 14 pages, every internal link resolves, and axe finds one moderate fault per page (landmarks with the same name: Starlight's
+  two "On this page" menus, and several "Not tried yet" asides on one page). This file and generator-options.md sit outside the site.
 
 ## Pages
 
 User guide, in reading order (`user/`):
 
-1. [index.md](user/index.md): what livecap is, and what it needs
-2. [install-windows.md](user/install-windows.md)
-3. [install-macos.md](user/install-macos.md)
-4. [first-run.md](user/first-run.md): Get started, then the first captions
-5. [captions.md](user/captions.md): the caption window and its settings
-6. [languages-and-models.md](user/languages-and-models.md): which recognizer, which translator
-7. [speak-for-me.md](user/speak-for-me.md)
-8. [virtual-microphones.md](user/virtual-microphones.md): step 11b's three setups
-9. [command-line.md](user/command-line.md): for testers who use a terminal
-10. [troubleshooting.md](user/troubleshooting.md)
+1. [index.md](src/content/docs/index.md): what livecap is, and what it needs (the site's front page)
+2. [install-windows.md](src/content/docs/user/install-windows.md)
+3. [install-macos.md](src/content/docs/user/install-macos.md)
+4. [first-run.md](src/content/docs/user/first-run.md): Get started, then the first captions
+5. [captions.md](src/content/docs/user/captions.md): the caption window and its settings
+6. [languages-and-models.md](src/content/docs/user/languages-and-models.md): which recognizer, which translator
+7. [speak-for-me.md](src/content/docs/user/speak-for-me.md)
+8. [virtual-microphones.md](src/content/docs/user/virtual-microphones.md): step 11b's three setups
+9. [command-line.md](src/content/docs/user/command-line.md): for testers who use a terminal
+10. [troubleshooting.md](src/content/docs/user/troubleshooting.md)
 
 Developer guide (`developer/`):
 
-1. [index.md](developer/index.md): what the code does and where
-2. [building.md](developer/building.md): macOS, Windows, and Linux for development
-3. [contributing.md](developer/contributing.md): checks, branches, stacked pull requests
-4. [models-and-voices.md](developer/models-and-voices.md): catalogues, publishing, voice licences
-5. [releasing.md](developer/releasing.md): installers, tags, signing
+1. [index.md](src/content/docs/developer/index.md): what the code does and where
+2. [building.md](src/content/docs/developer/building.md): macOS, Windows, and Linux for development
+3. [contributing.md](src/content/docs/developer/contributing.md): checks, branches, stacked pull requests
+4. [models-and-voices.md](src/content/docs/developer/models-and-voices.md): catalogues, publishing, voice licences
+5. [releasing.md](src/content/docs/developer/releasing.md): installers, tags, signing
 
 ## Found while writing (facts for John, not changes)
 
@@ -72,4 +73,6 @@ Developer guide (`developer/`):
 
 - **Q-D6:** where testers send bug reports: GitHub issues on livecap, or to John directly. The troubleshooting page has a `TODO(John)`.
 - **Q-D7:** the developer guide repeats much of `CLAUDE.md`. Keep both, or have `CLAUDE.md` point to the guide for the shared parts?
+- **Q-D9:** how the site gets published: a GitHub Pages workflow, run by hand or on `v*` tags only (livecap's rule on workflows), and
+  turning on Pages in the repository's settings. Nothing is published yet.
 - **Q-D8:** the site's address once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.

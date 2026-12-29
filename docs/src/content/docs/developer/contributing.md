@@ -46,3 +46,19 @@ Because the repository uses SHA-256 object IDs, `actions/checkout` can't fetch i
 - A test case that fails differently from what was expected stays in, asserting how it really fails.
 - `livecap file <recording.wav> --realtime` replays a recording through the same pipeline, with realistic delays. Saved debug recordings
   (the window's **Save audio**) come with the exact command that replays them.
+
+## Working on these docs
+
+The site is [Starlight](https://starlight.astro.build) (Astro), in `docs/`. You need Node and [pnpm](https://pnpm.io).
+
+```
+cd docs
+pnpm install
+pnpm dev      # a local preview that reloads as you edit
+pnpm build    # the finished site, in docs/dist
+```
+
+- Pages are Markdown in `docs/src/content/docs`: `user/` for people using livecap, `developer/` for people working on it. Each starts
+  with a `title:` header; the sidebar's order is in `docs/astro.config.mjs`.
+- Link to another page by its address relative to this one, such as `../first-run/`, not by its `.md` file name.
+- Mark a step nobody has tried with a `:::caution[Not tried yet]` aside.
