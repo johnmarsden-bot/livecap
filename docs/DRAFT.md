@@ -71,9 +71,9 @@ Developer guide (`developer/`):
 
 - **D-D9** (Q-D9): yes to a Pages workflow, `.github/workflows/docs.yml`: on `v*` tags or by hand only. It has never run, and nothing
   publishes until it's in livecap, Pages' source is set to GitHub Actions, and a run happens.
+- **D-D6** (Q-D6): testers send reports by private message to John, or as a GitHub issue; anyone else emails john@johnmarsden.dev.
 
 ## Open questions for John
 
-- **Q-D6:** where testers send bug reports: GitHub issues on livecap, or to John directly. The troubleshooting page has a `TODO(John)`.
 - **Q-D7:** the developer guide repeats much of `CLAUDE.md`. Keep both, or have `CLAUDE.md` point to the guide for the shared parts?
 - **Q-D8:** the site's address once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.

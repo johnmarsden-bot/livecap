@@ -47,10 +47,14 @@ is never used.
    the last minute of what livecap heard, with its captions, as a `.wav` and a `.txt`, in the `recordings` folder of livecap's data folder
    (Windows: `%LOCALAPPDATA%\livecap\data`; Mac: `~/Library/Application Support/livecap`). Nothing is saved unless you click it.
 2. On Windows, also take `livecap.log` from the same folder.
-3. Send them with a few words on what you expected and what happened: TODO(John): where testers send reports (GitHub issues, or to you
-   directly).
+3. Send them, with a few words on what you expected and what happened, in whichever of these suits you:
+   - a private message to John, if you know him;
+   - an issue on [livecap's GitHub page](https://github.com/johnmarsden-dev/livecap/issues), which anyone can read (needs a GitHub
+     account);
+   - otherwise, an email to [john@johnmarsden.dev](mailto:john@johnmarsden.dev).
 
-The recording holds the voices of everyone in that minute. Only send it if they're fine with that.
+The recording holds the voices of everyone in that minute. Only send it if they're fine with that, and send it privately, not on a
+GitHub issue, where anyone can hear it.
 
 :::caution[Not tried yet]
 Every row is from the code, the developer's notes and two live calls, not from testers' machines.
