@@ -1,37 +1,49 @@
-# livecap user docs: draft
+# livecap docs: draft
 
 **Written:** 2026-12-29, by a cloud session (research job R10) · **For:** John, to review before anything is published
 
-Draft pages for a GitHub Pages site, so friends can go from nothing to translated captions. This file is notes for the review, not a
+Draft pages for a GitHub Pages site: a user guide, so friends can go from nothing to translated captions, and a developer guide. This file is notes for the review, not a
 page of the site. Nothing is published and no pull request exists. A copy of the draft is in kb `livecap/docs-draft/`; this branch is the
 one to edit from now on.
 
 ## How the pages were written
 
-- From the public repository's `main` (`CLAUDE.md`, the command-line help in `src/main.rs`, the window's labels in `src/gui.rs` and
+- The user guide is from the public repository's `main` (`CLAUDE.md`, the command-line help in `src/main.rs`, the window's labels in `src/gui.rs` and
   `src/gui/`), and kb `livecap/next-steps.md` steps 11b, 16 and 18.
 - **Nothing here was run.** No livecap build or installer exists in the cloud session. Every step is read from code or notes, and the ones
   most likely to be wrong carry a `> **Not tried yet:**` line. Screens are described by their labels, not checked by eye.
+- The developer guide is from `CLAUDE.md`, `tools/hooks/pre-push`, `.github/workflows/installers.yml` and the module comments in `src/`,
+  plus a Linux development build tried on 2026-12-25 (kb `livecap/livecap.md`, P4).
 - Plain Markdown with relative links and no front matter, so any of the generators below can take them with small changes (listed per
   generator in [generator-options.md](generator-options.md)).
 
-## Pages, in reading order
+## Pages
 
-1. [index.md](index.md): what livecap is, and what it needs
-2. [install-windows.md](install-windows.md)
-3. [install-macos.md](install-macos.md)
-4. [first-run.md](first-run.md): Get started, then the first captions
-5. [captions.md](captions.md): the caption window and its settings
-6. [languages-and-models.md](languages-and-models.md): which recognizer, which translator
-7. [speak-for-me.md](speak-for-me.md)
-8. [virtual-microphones.md](virtual-microphones.md): step 11b's three setups
-9. [command-line.md](command-line.md): for testers who use a terminal
-10. [troubleshooting.md](troubleshooting.md)
+User guide, in reading order (`user/`):
+
+1. [index.md](user/index.md): what livecap is, and what it needs
+2. [install-windows.md](user/install-windows.md)
+3. [install-macos.md](user/install-macos.md)
+4. [first-run.md](user/first-run.md): Get started, then the first captions
+5. [captions.md](user/captions.md): the caption window and its settings
+6. [languages-and-models.md](user/languages-and-models.md): which recognizer, which translator
+7. [speak-for-me.md](user/speak-for-me.md)
+8. [virtual-microphones.md](user/virtual-microphones.md): step 11b's three setups
+9. [command-line.md](user/command-line.md): for testers who use a terminal
+10. [troubleshooting.md](user/troubleshooting.md)
+
+Developer guide (`developer/`):
+
+1. [index.md](developer/index.md): what the code does and where
+2. [building.md](developer/building.md): macOS, Windows, and Linux for development
+3. [contributing.md](developer/contributing.md): checks, branches, stacked pull requests
+4. [models-and-voices.md](developer/models-and-voices.md): catalogues, publishing, voice licences
+5. [releasing.md](developer/releasing.md): installers, tags, signing
 
 ## Found while writing (facts for John, not changes)
 
-- **No release to download.** The repository has no tags, so the Installers workflow has never made a release. The install pages have a
-  `TODO(John)` where the download link goes.
+- **No release to download yet.** The repository has no tags, so the Installers workflow has never made a release, and the Releases page
+  the install pages link to is empty until the first `v*` tag.
 - **On Windows, after Skip, a language pack gives no translations at first.** The default engine for finished sentences is TranslateGemma
   (`Engine::default()` in `src/translate/mod.rs`), and the window offers target languages for it only once it is downloaded
   (`target_options` in `src/gui.rs`). Get started's own download switches the engine to Opus-MT when TranslateGemma isn't ticked; Skip,
@@ -43,12 +55,21 @@ one to edit from now on.
 - **The macOS app is ad-hoc signed, not notarized**, so Gatekeeper blocks the first open. The Windows installer is unsigned, so SmartScreen
   warns. Both pages explain the way past; neither was tried on a clean machine.
 
+## Decisions (John, 2026-12-29)
+
+- **D-D1** (Q-D1): downloads are tagged GitHub releases, linked from the site. The install pages link the Releases page's latest release.
+- **D-D2** (Q-D2): the generator should be the most user-friendly and accessible: built-in accessibility support, and correct
+  accessibility markup. The measured comparison is in [generator-options.md](generator-options.md); the pick is still John's.
+- **D-D3** (Q-D3): the site lives in this `docs/` folder, in two parts: user docs, and developer docs with everything a developer needs to
+  get running and contribute.
+- **D-D4** (Q-D4): Linux should be supported if it can be worked out, and it's fine if not. A Linux download needs a walkthrough of where to
+  install it (where programs go on Linux), not just the file.
+- **D-D5** (Q-D5): yes, the window links to the virtual-microphone page, beside Speak for me's output choice. That's a code change, parked
+  in kb `livecap/next-steps.md` step 11b.
+
 ## Open questions for John
 
-- **Q-D1:** Where do friends download the installers: a GitHub release from a `v*` tag, or the workflow's artifacts (which need a GitHub
-  account to download)?
-- **Q-D2:** Which generator (facts in [generator-options.md](generator-options.md))?
-- **Q-D3:** Where the site's source lives: this `docs/` folder in livecap, or its own repository.
-- **Q-D4:** Linux: say "not supported", or leave it out? The pages say not supported (only a development build has been tried there).
-- **Q-D5:** Should the window's help link (step 11b: "link it from the window, beside Speak for me's output choice") point at the published
-  virtual-microphones page?
+- **Q-D2 (still open):** which generator, given the comparison.
+- **Q-D6:** where testers send bug reports: GitHub issues on livecap, or to John directly. The troubleshooting page has a `TODO(John)`.
+- **Q-D7:** the developer guide repeats much of `CLAUDE.md`. Keep both, or have `CLAUDE.md` point to the guide for the shared parts?
+- **Q-D8:** the site's address once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.
