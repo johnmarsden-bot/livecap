@@ -59,7 +59,8 @@ Developer guide (`developer/`):
 
 - **D-D1** (Q-D1): downloads are tagged GitHub releases, linked from the site. The install pages link the Releases page's latest release.
 - **D-D2** (Q-D2): the generator should be the most user-friendly and accessible: built-in accessibility support, and correct
-  accessibility markup. The measured comparison is in [generator-options.md](generator-options.md); the pick is still John's.
+  accessibility markup. The measured comparison is in [generator-options.md](generator-options.md). **Picked: Starlight** (John,
+  2026-12-29: it measured best, and a friend of his worked on Astro).
 - **D-D3** (Q-D3): the site lives in this `docs/` folder, in two parts: user docs, and developer docs with everything a developer needs to
   get running and contribute.
 - **D-D4** (Q-D4): Linux should be supported if it can be worked out, and it's fine if not. A Linux download needs a walkthrough of where to
@@ -69,7 +70,6 @@ Developer guide (`developer/`):
 
 ## Open questions for John
 
-- **Q-D2 (still open):** which generator, given the comparison.
 - **Q-D6:** where testers send bug reports: GitHub issues on livecap, or to John directly. The troubleshooting page has a `TODO(John)`.
 - **Q-D7:** the developer guide repeats much of `CLAUDE.md`. Keep both, or have `CLAUDE.md` point to the guide for the shared parts?
 - **Q-D8:** the site's address once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.
