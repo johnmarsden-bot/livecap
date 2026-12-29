@@ -76,4 +76,5 @@ Developer guide (`developer/`):
 ## Open questions for John
 
 - **Q-D7:** the developer guide repeats much of `CLAUDE.md`. Keep both, or have `CLAUDE.md` point to the guide for the shared parts?
-- **Q-D8:** the site's address once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.
+- **Q-D8:** the site's address. John wants his own domain (2026-12-29), and wants to rethink livecap's name first, since it suggests
+  one job and the app does more. The address, `site`/`base` in `astro.config.mjs` and a `public/CNAME` wait on the name. Was: once published: the default `johnmarsden-dev.github.io/livecap`, or a domain of your own.
